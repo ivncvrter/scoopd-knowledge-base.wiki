@@ -21,6 +21,7 @@ Note: Attaching items to wiki.  In some cases, it maybe neccessary to upload a d
 1. Browse to our [GitHub Page](https://github.com/ivncvrter/scoopd-knowledge-base/wiki)
 1. Login with your company Scoopd email address, such as _patrick@scoopdtx.com_
 1. Click on the _Wiki_ tab 
-1. Search and find the document in question
+1. Find the document in question
+1. Click Edit
 1. Enhance the procedure
 1. Click Save page
